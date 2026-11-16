@@ -1,7 +1,7 @@
 /**
  * task-launch/src/profile.ts
  *
- * Agent profile for the MetaAIVM estate. Applies to agents carrying the
+ * Agent profile for the MetaAIVM Pens. Applies to agents carrying the
  * Hatch autoloaded identifier or the `ipnext` identifier.
  *
  * Observed identifiers (2026-09-30):
@@ -26,7 +26,7 @@ export interface EstateIdentity {
   hatchAutoloaded: boolean;
 }
 
-/** Read the estate identity from the runtime environment. */
+/** Read the Pens identity from the runtime environment. */
 export function readEstateIdentity(env: NodeJS.ProcessEnv = process.env): EstateIdentity {
   const hostname = env.HOSTNAME ?? env.HOST ?? null;
   const vmFqdn =
@@ -54,7 +54,7 @@ export interface ProfiledLaunch {
 }
 
 /**
- * Pre-agent profile path: when the estate identity matches, the task is
+ * Pre-agent profile path: when the Pens identity matches, the task is
  * launched through launcher.launch (directive injected); otherwise the
  * body passes through unchanged.
  */
